@@ -1,0 +1,13 @@
+{
+  "name": "blackjack-counter",
+  "version": "1.0.0",
+  "description": "Blackjack with a Hi-Lo card counting trainer. Static site, no build step.",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/engine.test.js tests/ui.test.js",
+    "start": "npx --yes serve public"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.0"
+  }
+}
